@@ -1,0 +1,5 @@
+.DS_Store
+.in_use/
+*.swp
+.vscode/
+.idea/
